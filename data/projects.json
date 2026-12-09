@@ -1,0 +1,120 @@
+{
+  "profile": {
+    "name": "Augusto Azevedo",
+    "location": "Florianópolis, Brazil",
+    "github": "https://github.com/augustoazvdo"
+  },
+  "syncedAt": "2026-12-09T18:59:55.590Z",
+  "projects": [
+    {
+      "id": "weplan",
+      "title": "WePlan Educação",
+      "category": "products",
+      "kind": "Financial education",
+      "description": "Making financial education something you can actually put into practice.",
+      "detail": "A Portuguese-language learning platform with structured courses, guided exercises and progress tracking. Built to turn financial concepts into everyday decisions.",
+      "mark": "we.",
+      "color": "olive",
+      "stack": [
+        "Next.js",
+        "TypeScript",
+        "React"
+      ],
+      "source": null
+    },
+    {
+      "id": "atlas",
+      "title": "Atlas",
+      "category": "products",
+      "kind": "Investment operations",
+      "description": "Less spreadsheet juggling. More clarity for investment offices.",
+      "detail": "A workspace for investment teams to organize client custody, capital flows, revenue and commission payouts, with monthly closing workflows.",
+      "mark": "A",
+      "color": "clay",
+      "stack": [
+        "React",
+        "Node.js",
+        "SQLite"
+      ],
+      "source": null
+    },
+    {
+      "id": "wavelink",
+      "title": "WaveLink",
+      "category": "products",
+      "kind": "Wellness technology",
+      "description": "Exploring a simpler connection between a phone camera and wellbeing.",
+      "detail": "A web presentation exploring camera-based wellness estimates and how they could fit into existing care journeys. A wellness concept, not a medical diagnostic tool.",
+      "mark": "~",
+      "color": "blue",
+      "stack": [
+        "HTML",
+        "CSS",
+        "Cloudflare"
+      ],
+      "source": null
+    },
+    {
+      "id": "bootstrap",
+      "title": "A setup that feels like home",
+      "category": "tools",
+      "kind": "Developer tools",
+      "description": "My development environment, packed up and ready for the next machine.",
+      "detail": "A personal bootstrap and configuration toolkit for macOS and Omarchy. Includes a web planner to review setup choices before applying them.",
+      "mark": ">_",
+      "color": "sand",
+      "stack": [
+        "Python",
+        "Shell",
+        "React"
+      ],
+      "source": null
+    },
+    {
+      "id": "mac-bootstrap",
+      "title": "The Mac toolkit",
+      "category": "tools",
+      "kind": "macOS automation",
+      "description": "Small native utilities and automation for a less fiddly Mac.",
+      "detail": "A collection of macOS setup tools, workstation automation and small native Swift applications. Practical experiments in making a development machine easier to use.",
+      "mark": "⌘",
+      "color": "lavender",
+      "stack": [
+        "Python",
+        "Shell",
+        "Swift"
+      ],
+      "source": null
+    },
+    {
+      "id": "iphone-info",
+      "title": "iPhone Info",
+      "category": "ios",
+      "kind": "iOS application",
+      "description": "A closer look at the hardware in your pocket.",
+      "detail": "An iOS hardware dashboard for processor, memory, storage, battery, display, network and sensors, using public iOS APIs and a device catalog. Battery electrical readings are estimates.",
+      "mark": "i.",
+      "color": "blue",
+      "stack": [
+        "Swift",
+        "SwiftUI"
+      ],
+      "source": "https://github.com/augustoazvdo/iphone-info"
+    },
+    {
+      "id": "speedcam",
+      "title": "SpeedCam",
+      "category": "ios",
+      "kind": "iOS concept",
+      "description": "The view ahead, with a little more context.",
+      "detail": "A planned dashcam-style iPhone app that adds a GPS speedometer overlay to recorded video. Currently a specification and design project; not a released application.",
+      "mark": "↗",
+      "color": "clay",
+      "stack": [
+        "Swift",
+        "iOS"
+      ],
+      "source": "https://github.com/augustoazvdo/speedcam-ios"
+    }
+  ]
+}

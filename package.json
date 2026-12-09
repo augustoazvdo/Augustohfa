@@ -1,0 +1,13 @@
+{
+  "name": "augusto-personal-site",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22.12" },
+  "scripts": {
+    "dev": "node scripts/serve.mjs --dev",
+    "build": "node scripts/build.mjs",
+    "start": "node scripts/serve.mjs",
+    "test": "node --test",
+    "sync": "node scripts/sync-projects.mjs"
+  }
+}
