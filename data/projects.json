@@ -4,7 +4,7 @@
     "location": "Florianópolis, Brazil",
     "github": "https://github.com/augustoazvdo"
   },
-  "syncedAt": "2026-12-09T18:59:55.590Z",
+  "syncedAt": "2026-12-09T19:07:35.500Z",
   "projects": [
     {
       "id": "weplan",
@@ -105,9 +105,9 @@
       "id": "speedcam",
       "title": "SpeedCam",
       "category": "ios",
-      "kind": "iOS concept",
+      "kind": "iOS application",
       "description": "The view ahead, with a little more context.",
-      "detail": "A planned dashcam-style iPhone app that adds a GPS speedometer overlay to recorded video. Currently a specification and design project; not a released application.",
+      "detail": "A dashcam-style iPhone app that adds a GPS speedometer overlay to recorded video. Built in Swift, with ongoing work on real-device verification.",
       "mark": "↗",
       "color": "clay",
       "stack": [

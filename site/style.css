@@ -1,3 +1,5 @@
+/* Keep the disclosure focus ring inside its overflow-clipped card. */
+.project-card summary:focus-visible{outline-offset:-3px}
 @font-face{font-family:Instrument Serif;src:url('/assets/instrument-serif.ttf') format('truetype');font-display:swap;font-weight:400;font-style:normal}
 @font-face{font-family:Instrument Serif;src:url('/assets/instrument-serif-italic.ttf') format('truetype');font-display:swap;font-weight:400;font-style:italic}
 @font-face{font-family:DM Sans;src:url('/assets/dm-sans.ttf') format('truetype');font-display:swap;font-weight:100 900}
